@@ -1,7 +1,8 @@
-import { Box, Text, useApp } from 'ink';
+import { Box, Text } from 'ink';
 import Spinner from 'ink-spinner';
 import type React from 'react';
 import { useCallback } from 'react';
+import { useFlowExit } from '../../hooks/use-flow-exit.js';
 import { useFlowState } from '../../hooks/use-flow-state.js';
 
 export interface CancelViewProps {
@@ -11,13 +12,9 @@ export interface CancelViewProps {
 }
 
 export const CancelView: React.FC<CancelViewProps> = ({ approvalId, cancel, onComplete }) => {
-  const { exit } = useApp();
   const action = useCallback(() => cancel(), [cancel]);
-  const handleComplete = useCallback(() => {
-    onComplete();
-    exit();
-  }, [onComplete, exit]);
-  const { status } = useFlowState(action, handleComplete);
+  const { finish } = useFlowExit(onComplete);
+  const { status } = useFlowState(action, finish);
 
   if (status === 'loading') {
     return (
