@@ -51,5 +51,5 @@ the generated file alongside your code. CI fails without one.
 
 ## Reporting bugs
 
-File issues at <https://github.com/inflowpayai/inflow-cli/issues>. For security issues, see `SECURITY.md` — do not open
+File issues at <https://github.com/glowhub-1028/inflow-cli/issues>. For security issues, see `SECURITY.md` — do not open
 a public issue.

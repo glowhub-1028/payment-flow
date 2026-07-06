@@ -28,7 +28,7 @@ const LLMS_HEADER = `# InFlow CLI
 > Agentic MPP / x402 payments from your machine. A wallet for your agents to onboard and pay.
 > Agent setup: https://inflowcli.ai/skill.md
 > Payments playbook: https://inflowcli.ai/skills/agentic-payments.md
-> Source: https://github.com/inflowpayai/inflow-cli
+> Source: https://github.com/glowhub-1028/inflow-cli
 
 `;
 

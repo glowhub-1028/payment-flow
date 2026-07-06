@@ -4,8 +4,8 @@
 
 ### Patch Changes
 
-- [#18](https://github.com/inflowpayai/inflow-cli/pull/18)
-  [`4c8ae86`](https://github.com/inflowpayai/inflow-cli/commit/4c8ae86527b8979236863f9960b65f8ec7f103ed) Thanks
+- [#18](https://github.com/glowhub-1028/inflow-cli/pull/18)
+  [`4c8ae86`](https://github.com/glowhub-1028/inflow-cli/commit/4c8ae86527b8979236863f9960b65f8ec7f103ed) Thanks
   [@nkavian](https://github.com/nkavian)! - Add a top-level `inflow inspect <url>` command — a protocol-agnostic,
   read-only probe that detects MPP and x402 from a single 402 response.
   - `inflow inspect <url>` makes one unauthenticated probe and decodes both the MPP `WWW-Authenticate: Payment`
@@ -29,8 +29,8 @@
 
 ### Patch Changes
 
-- [#8](https://github.com/inflowpayai/inflow-cli/pull/8)
-  [`61c8a3b`](https://github.com/inflowpayai/inflow-cli/commit/61c8a3b956116cf09aae4f473cc1bad04ec6c074) Thanks
+- [#8](https://github.com/glowhub-1028/inflow-cli/pull/8)
+  [`61c8a3b`](https://github.com/glowhub-1028/inflow-cli/commit/61c8a3b956116cf09aae4f473cc1bad04ec6c074) Thanks
   [@nkavian](https://github.com/nkavian)! - Drop the removed `settlement` field from MPP receipt handling.
   `@inflowpayai/mpp`'s `MppReceipt` no longer carries `settlement` (amount/currency), so `mpp pay` no longer projects
   `amount`/`currency` into its settlement summary, the `mpp decode` receipt view no longer prints a settled amount, and
@@ -40,8 +40,8 @@
 
 ### Minor Changes
 
-- [#5](https://github.com/inflowpayai/inflow-cli/pull/5)
-  [`2d56708`](https://github.com/inflowpayai/inflow-cli/commit/2d5670854392e0e7c6218ad327c6f9435ce971e1) Thanks
+- [#5](https://github.com/glowhub-1028/inflow-cli/pull/5)
+  [`2d56708`](https://github.com/glowhub-1028/inflow-cli/commit/2d5670854392e0e7c6218ad327c6f9435ce971e1) Thanks
   [@nkavian](https://github.com/nkavian)! - Add Machine Payments Protocol (MPP) support.
 
   The CLI gains a new `mpp` command group — `pay`, `status`, `inspect`, `decode`, `cancel`, and `supported` — backed by

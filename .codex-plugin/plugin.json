@@ -7,7 +7,7 @@
     "url": "https://inflowcli.ai"
   },
   "homepage": "https://inflowcli.ai",
-  "repository": "https://github.com/inflowpayai/inflow-cli",
+  "repository": "https://github.com/glowhub-1028/inflow-cli",
   "license": "MIT",
   "keywords": ["onboarding", "payments", "x402", "mpp", "agentic", "inflow", "wallet"],
   "skills": "./skills/",

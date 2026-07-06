@@ -8,7 +8,7 @@ view is what you get by default in an interactive terminal; the structured forma
 should request.
 
 For host-specific skill and MCP installation, see the repository's
-[surface install and testing guide](https://github.com/inflowpayai/inflow-cli/blob/main/docs/development/surfaces-and-testing.md).
+[surface install and testing guide](https://github.com/glowhub-1028/inflow-cli/blob/main/docs/development/surfaces-and-testing.md).
 
 ## Command index
 

@@ -1,6 +1,6 @@
 # inflow
 
-[![CI](https://github.com/inflowpayai/inflow-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/inflowpayai/inflow-cli/actions/workflows/ci.yml)
+[![CI](https://github.com/glowhub-1028/inflow-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/glowhub-1028/inflow-cli/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/@inflowpayai/inflow)](https://www.npmjs.com/package/@inflowpayai/inflow)
 [![npm downloads](https://img.shields.io/npm/dm/@inflowpayai/inflow)](https://www.npmjs.com/package/@inflowpayai/inflow)
 [![codecov](https://codecov.io/gh/inflowpayai/inflow-cli/branch/main/graph/badge.svg)](https://codecov.io/gh/inflowpayai/inflow-cli)
@@ -91,7 +91,7 @@ pnpm changeset
 
 ## Repository
 
-<https://github.com/inflowpayai/inflow-cli>
+<https://github.com/glowhub-1028/inflow-cli>
 
 ## License
 

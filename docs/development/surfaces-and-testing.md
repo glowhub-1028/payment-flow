@@ -315,7 +315,7 @@ If `inflow` is not on `PATH`, OpenClaw should offer to install the binary with n
 Before ClawHub publication, install from git if your OpenClaw build supports plugin installs:
 
 ```bash
-openclaw plugins install git:github.com/inflowpayai/inflow-cli@<tag>
+openclaw plugins install git:github.com/glowhub-1028/inflow-cli@<tag>
 ```
 
 ### Test
@@ -347,7 +347,7 @@ npm install -g @inflowpayai/inflow@latest
 For git plugin installs:
 
 ```bash
-openclaw plugins install git:github.com/inflowpayai/inflow-cli@<new-tag> --force
+openclaw plugins install git:github.com/glowhub-1028/inflow-cli@<new-tag> --force
 ```
 
 ## Hermes

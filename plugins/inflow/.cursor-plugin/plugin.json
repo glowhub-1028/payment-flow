@@ -7,7 +7,7 @@
     "name": "Jarwin, Inc."
   },
   "homepage": "https://inflowcli.ai",
-  "repository": "https://github.com/inflowpayai/inflow-cli",
+  "repository": "https://github.com/glowhub-1028/inflow-cli",
   "license": "MIT",
   "keywords": ["payments", "inflow", "x402", "mpp", "agentic", "wallet", "mcp"],
   "category": "payments",

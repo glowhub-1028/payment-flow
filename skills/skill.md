@@ -73,7 +73,7 @@ The CLI is self-describing - prefer querying it over static docs: `inflow --llms
 ## Links
 
 - Command index: https://inflowcli.ai/llms.txt (full reference: https://inflowcli.ai/llms-full.txt)
-- Source: https://github.com/inflowpayai/inflow-cli
+- Source: https://github.com/glowhub-1028/inflow-cli
 - Web app: https://app.inflowpay.ai
 - MPP protocol: https://mpp.dev
 - x402 protocol: https://x402.org

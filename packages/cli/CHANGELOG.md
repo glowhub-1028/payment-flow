@@ -4,25 +4,25 @@
 
 ### Minor Changes
 
-- [#33](https://github.com/inflowpayai/inflow-cli/pull/33)
-  [`f7d709d`](https://github.com/inflowpayai/inflow-cli/commit/f7d709d43b9a6ee9765479e1d95ffcad6df6cfd6) Thanks
+- [#33](https://github.com/glowhub-1028/inflow-cli/pull/33)
+  [`f7d709d`](https://github.com/glowhub-1028/inflow-cli/commit/f7d709d43b9a6ee9765479e1d95ffcad6df6cfd6) Thanks
   [@nkavian](https://github.com/nkavian)! - Surface the MPP challenge `opaque` blob in `mpp decode` output and the
   settled `amount`/`currency` on the pay result.
 
 ### Patch Changes
 
-- [#28](https://github.com/inflowpayai/inflow-cli/pull/28)
-  [`c5a6e9d`](https://github.com/inflowpayai/inflow-cli/commit/c5a6e9d75b99aef7c4ecd0a2b332fc53742e3e18) Thanks
+- [#28](https://github.com/glowhub-1028/inflow-cli/pull/28)
+  [`c5a6e9d`](https://github.com/glowhub-1028/inflow-cli/commit/c5a6e9d75b99aef7c4ecd0a2b332fc53742e3e18) Thanks
   [@mnebliienko](https://github.com/mnebliienko)! - Normalize balance decimal response strings before rendering CLI
   output.
 
-- [#34](https://github.com/inflowpayai/inflow-cli/pull/34)
-  [`c27ea56`](https://github.com/inflowpayai/inflow-cli/commit/c27ea56e85d69337be7843a189e5237c6578e261) Thanks
+- [#34](https://github.com/glowhub-1028/inflow-cli/pull/34)
+  [`c27ea56`](https://github.com/glowhub-1028/inflow-cli/commit/c27ea56e85d69337be7843a189e5237c6578e261) Thanks
   [@nkavian](https://github.com/nkavian)! - Bump `@inflowpayai/mpp` to `^0.7.0` and `@inflowpayai/mpp-buyer` to
   `^0.6.1`.
 
-- [#29](https://github.com/inflowpayai/inflow-cli/pull/29)
-  [`15f963c`](https://github.com/inflowpayai/inflow-cli/commit/15f963cbaf8a895c518d2fac9eb0908286dd88c7) Thanks
+- [#29](https://github.com/glowhub-1028/inflow-cli/pull/29)
+  [`15f963c`](https://github.com/glowhub-1028/inflow-cli/commit/15f963cbaf8a895c518d2fac9eb0908286dd88c7) Thanks
   [@mnebliienko](https://github.com/mnebliienko)! - Default the production API base URL to `https://api.inflowpay.ai`
   for data endpoints, while OAuth/device auth keeps using `https://app.inflowpay.ai`. A single `INFLOW_BASE_URL` (or
   `apiBaseUrl`) override still redirects both hosts, so pointing the CLI at another environment stays a one-variable
@@ -32,8 +32,8 @@
 
 ### Minor Changes
 
-- [#26](https://github.com/inflowpayai/inflow-cli/pull/26)
-  [`30f0b97`](https://github.com/inflowpayai/inflow-cli/commit/30f0b976849ee2d424324c572f881dd37ce126b4) Thanks
+- [#26](https://github.com/glowhub-1028/inflow-cli/pull/26)
+  [`30f0b97`](https://github.com/glowhub-1028/inflow-cli/commit/30f0b976849ee2d424324c572f881dd37ce126b4) Thanks
   [@nkavian](https://github.com/nkavian)! - Surface Tempo MPP challenges in the `inspect`, `mpp inspect`, and `mpp pay`
   flows. Tempo challenges are projected and selected by their on-the-wire `amount` and `currency` — the same compact
   projection used for the `inflow` method — and can be paid with `--payment-method tempo`. The CLI carries no Tempo
@@ -44,8 +44,8 @@
 
 ### Minor Changes
 
-- [#21](https://github.com/inflowpayai/inflow-cli/pull/21)
-  [`0127f1c`](https://github.com/inflowpayai/inflow-cli/commit/0127f1c37f72c1daab791dbf849c66431978ecae) Thanks
+- [#21](https://github.com/glowhub-1028/inflow-cli/pull/21)
+  [`0127f1c`](https://github.com/glowhub-1028/inflow-cli/commit/0127f1c37f72c1daab791dbf849c66431978ecae) Thanks
   [@nkavian](https://github.com/nkavian)! - Add `--bootstrap` and named-skill support to `--skill`, and project the web
   agent docs from the binary.
   - `--bootstrap` prints the agent setup guide (install, authenticate, load a playbook) - the same text served at
@@ -64,8 +64,8 @@
 
 ### Patch Changes
 
-- [#19](https://github.com/inflowpayai/inflow-cli/pull/19)
-  [`815b6a6`](https://github.com/inflowpayai/inflow-cli/commit/815b6a6e98415f421f9746b73bdef3333ad0894c) Thanks
+- [#19](https://github.com/glowhub-1028/inflow-cli/pull/19)
+  [`815b6a6`](https://github.com/glowhub-1028/inflow-cli/commit/815b6a6e98415f421f9746b73bdef3333ad0894c) Thanks
   [@mnebliienko](https://github.com/mnebliienko)! - Propagate the terminal result of `mpp`/`x402` `pay` and `status` in
   agent mode.
 
@@ -80,13 +80,13 @@
 
 ### Patch Changes
 
-- [#16](https://github.com/inflowpayai/inflow-cli/pull/16)
-  [`5efbbbd`](https://github.com/inflowpayai/inflow-cli/commit/5efbbbd55054bc40346c44a211521c3d72ce20c1) Thanks
+- [#16](https://github.com/glowhub-1028/inflow-cli/pull/16)
+  [`5efbbbd`](https://github.com/glowhub-1028/inflow-cli/commit/5efbbbd55054bc40346c44a211521c3d72ce20c1) Thanks
   [@mnebliienko](https://github.com/mnebliienko)! - Document per-surface skill and MCP installation, testing, and update
   flows, and accept assignment-form global boolean flags such as `--verbose=true`.
 
-- [#18](https://github.com/inflowpayai/inflow-cli/pull/18)
-  [`4c8ae86`](https://github.com/inflowpayai/inflow-cli/commit/4c8ae86527b8979236863f9960b65f8ec7f103ed) Thanks
+- [#18](https://github.com/glowhub-1028/inflow-cli/pull/18)
+  [`4c8ae86`](https://github.com/glowhub-1028/inflow-cli/commit/4c8ae86527b8979236863f9960b65f8ec7f103ed) Thanks
   [@nkavian](https://github.com/nkavian)! - Add a top-level `inflow inspect <url>` command — a protocol-agnostic,
   read-only probe that detects MPP and x402 from a single 402 response.
   - `inflow inspect <url>` makes one unauthenticated probe and decodes both the MPP `WWW-Authenticate: Payment`
@@ -110,8 +110,8 @@
 
 ### Patch Changes
 
-- [#14](https://github.com/inflowpayai/inflow-cli/pull/14)
-  [`278209e`](https://github.com/inflowpayai/inflow-cli/commit/278209ec13f733c0eff88a7b39823a6da2468b85) Thanks
+- [#14](https://github.com/glowhub-1028/inflow-cli/pull/14)
+  [`278209e`](https://github.com/glowhub-1028/inflow-cli/commit/278209ec13f733c0eff88a7b39823a6da2468b85) Thanks
   [@nkavian](https://github.com/nkavian)! - Clear the pending device-auth record after a successful inline `auth login`.
 
   The inline (agent / `--interval`) device-login path persisted the new tokens but left `pendingDeviceAuth` in the
@@ -124,8 +124,8 @@
 
 ### Patch Changes
 
-- [#12](https://github.com/inflowpayai/inflow-cli/pull/12)
-  [`8036cd1`](https://github.com/inflowpayai/inflow-cli/commit/8036cd1e37531cce85b2e21df4ab930827cc0cf0) Thanks
+- [#12](https://github.com/glowhub-1028/inflow-cli/pull/12)
+  [`8036cd1`](https://github.com/glowhub-1028/inflow-cli/commit/8036cd1e37531cce85b2e21df4ab930827cc0cf0) Thanks
   [@nkavian](https://github.com/nkavian)! - Unify plugin install naming and keep `pnpm verify` idempotent.
   - Rename the Cursor and agents marketplaces to `inflow` (matching the Claude marketplace, the plugin, and the `inflow`
     binary), so the install target is `inflow@inflow` on every host.
@@ -139,8 +139,8 @@
 
 ### Patch Changes
 
-- [#10](https://github.com/inflowpayai/inflow-cli/pull/10)
-  [`fa8d827`](https://github.com/inflowpayai/inflow-cli/commit/fa8d827e82dc556dddb2d39b7c450bcc715c1fb5) Thanks
+- [#10](https://github.com/glowhub-1028/inflow-cli/pull/10)
+  [`fa8d827`](https://github.com/glowhub-1028/inflow-cli/commit/fa8d827e82dc556dddb2d39b7c450bcc715c1fb5) Thanks
   [@nkavian](https://github.com/nkavian)! - Fix the plugin bundle so the skill and MCP server actually load, and broaden
   host coverage.
   - Add `skills`, `.mcp.json`, and `assets` symlinks under `plugins/inflow/` so the per-plugin manifests' `./skills/`,
@@ -156,8 +156,8 @@
 
 ### Patch Changes
 
-- [#8](https://github.com/inflowpayai/inflow-cli/pull/8)
-  [`61c8a3b`](https://github.com/inflowpayai/inflow-cli/commit/61c8a3b956116cf09aae4f473cc1bad04ec6c074) Thanks
+- [#8](https://github.com/glowhub-1028/inflow-cli/pull/8)
+  [`61c8a3b`](https://github.com/glowhub-1028/inflow-cli/commit/61c8a3b956116cf09aae4f473cc1bad04ec6c074) Thanks
   [@nkavian](https://github.com/nkavian)! - Drop the removed `settlement` field from MPP receipt handling.
   `@inflowpayai/mpp`'s `MppReceipt` no longer carries `settlement` (amount/currency), so `mpp pay` no longer projects
   `amount`/`currency` into its settlement summary, the `mpp decode` receipt view no longer prints a settled amount, and
@@ -167,8 +167,8 @@
 
 ### Minor Changes
 
-- [#5](https://github.com/inflowpayai/inflow-cli/pull/5)
-  [`2d56708`](https://github.com/inflowpayai/inflow-cli/commit/2d5670854392e0e7c6218ad327c6f9435ce971e1) Thanks
+- [#5](https://github.com/glowhub-1028/inflow-cli/pull/5)
+  [`2d56708`](https://github.com/glowhub-1028/inflow-cli/commit/2d5670854392e0e7c6218ad327c6f9435ce971e1) Thanks
   [@nkavian](https://github.com/nkavian)! - Add Machine Payments Protocol (MPP) support.
 
   The CLI gains a new `mpp` command group — `pay`, `status`, `inspect`, `decode`, `cancel`, and `supported` — backed by
@@ -181,6 +181,6 @@
 
 ### Patch Changes
 
-- [#2](https://github.com/inflowpayai/inflow-cli/pull/2)
-  [`c1879a0`](https://github.com/inflowpayai/inflow-cli/commit/c1879a0a2a907ae469a779a5049996607cf0fef0) Thanks
+- [#2](https://github.com/glowhub-1028/inflow-cli/pull/2)
+  [`c1879a0`](https://github.com/glowhub-1028/inflow-cli/commit/c1879a0a2a907ae469a779a5049996607cf0fef0) Thanks
   [@nkavian](https://github.com/nkavian)! - Fix CI test races and pnpm-only settings leaking into npm.
